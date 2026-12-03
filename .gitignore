@@ -1,0 +1,5 @@
+node_modules/
+db/*.sqlite
+uploads/*
+!uploads/.gitkeep
+.DS_Store
